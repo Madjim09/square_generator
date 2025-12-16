@@ -6,6 +6,7 @@ import (
 	"os"
 )
 
+// InputUser считывает два целых числа, введённых пользователем с клавиатуры
 func InputUser() (int, int, error) {
 	reader := bufio.NewReader(os.Stdin)
 	var n, m int
